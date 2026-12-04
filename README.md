@@ -77,9 +77,8 @@
 
 ## 📫 Contact
 
-[![Telegram](https://img.shields.io/badge/Telegram-@DorfySama-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/@DorfySama)
-
-[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dsamacreations@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@DorfySama-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DorfySama)
+[![Email](https://img.shields.io/badge/Email-dsamacreations%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dsamacreations@gmail.com)
 
 💬 Want a prototype or gameplay system? Open an issue in any of my repositories or contact me!
 
