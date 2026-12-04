@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Egor (Dorfy373)
+# 👋 Hi, I'm Egor (DorfySama)
 
 ### 🎮 Unity Game Developer · C# Gameplay Programmer
 
@@ -31,24 +31,24 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://github.com/Dorfy373/Sakura-Drive">
-        <img src="https://raw.githubusercontent.com/Dorfy373/Sakura-Drive/main/Screenshots/drifting.png" alt="Sakura Drive"><br>
+      <a href="https://github.com/DorfySama/Sakura-Drive">
+        <img src="https://raw.githubusercontent.com/DorfySama/Sakura-Drive/main/Screenshots/drifting.png" alt="Sakura Drive"><br>
         <b>🌸 Sakura Drive</b>
       </a><br>
       <sub>3D arcade driving · Drifting · Nitro</sub><br>
       <sub>Unity 6 · HDRP · Wheel Colliders</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/Dorfy373/Simply">
-        <img src="https://raw.githubusercontent.com/Dorfy373/Simply/main/Screenshots/Combat.png" alt="Simply"><br>
+      <a href="https://github.com/DorfySama/Simply">
+        <img src="https://raw.githubusercontent.com/DorfySama/Simply/main/Screenshots/Combat.png" alt="Simply"><br>
         <b>🐰 Simply</b>
       </a><br>
       <sub>3D Action RPG · Combos · Inventory</sub><br>
       <sub>Unity 6 · URP</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/Dorfy373/2D-Top-Down-Shooter">
-        <img src="https://raw.githubusercontent.com/Dorfy373/2D-Top-Down-Shooter/main/Screenshots/Attack.png" alt="2D Top-Down Shooter"><br>
+      <a href="https://github.com/DorfySama/2D-Top-Down-Shooter">
+        <img src="https://raw.githubusercontent.com/DorfySama/2D-Top-Down-Shooter/main/Screenshots/Attack.png" alt="2D Top-Down Shooter"><br>
         <b>🐸 2D Top-Down Shooter</b>
       </a><br>
       <sub>2D action · Dash · Skeleton AI</sub><br>
